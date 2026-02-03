@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aviation Ops Software | Real-Time Ground Operations</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Airplane Emoji Scroll Indicator -->
+    <div class="airplane-indicator">✈️</div>
+    
+    <!-- 3D Background Scene -->
+    <div class="space-background">
+        <canvas id="space-canvas"></canvas>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav" id="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🚀</span>
+                <span>OpsCore</span>
+            </div>
+            <button class="nav-cta">Get Started</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-headline">
+                <span class="gradient-text">Global Aviation Operations</span>
+                <span class="hero-subtext">Powered by Real-Time Intelligence</span>
+            </h1>
+            <p class="hero-description">Four integrated modules that transform ground operations, passenger services, and airline loyalty programs across the globe.</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-value">98.7%</div>
+                    <div class="stat-label">SLA Compliance</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">2.4s</div>
+                    <div class="stat-label">Avg Response</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Real-Time</div>
+                </div>
+            </div>
+            <button class="cta-button">Explore Our Modules ↓</button>
+        </div>
+    </section>
+
+    <!-- Modules Section with Sidebar -->
+    <section class="modules-section">
+        <!-- Fixed Sidebar Navigation -->
+        <div class="modules-sidebar">
+            <div class="sidebar-item active" data-module="0">
+                <div class="sidebar-icon">📊</div>
+                <div class="sidebar-text">
+                    <div class="sidebar-title">RAMP Report</div>
+                    <div class="sidebar-subtitle">Operations Dashboard</div>
+                </div>
+            </div>
+            <div class="sidebar-item" data-module="1">
+                <div class="sidebar-icon">♿</div>
+                <div class="sidebar-text">
+                    <div class="sidebar-title">Wheelchair Requests</div>
+                    <div class="sidebar-subtitle">Instant Dispatch</div>
+                </div>
+            </div>
+            <div class="sidebar-item" data-module="2">
+                <div class="sidebar-icon">📡</div>
+                <div class="sidebar-text">
+                    <div class="sidebar-title">Real-Time Monitoring</div>
+                    <div class="sidebar-subtitle">Live Service Board</div>
+                </div>
+            </div>
+            <div class="sidebar-item" data-module="3">
+                <div class="sidebar-icon">🤖</div>
+                <div class="sidebar-text">
+                    <div class="sidebar-title">Avatars Kiosk</div>
+                    <div class="sidebar-subtitle">AI Assistants</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scrollable Content -->
+        <div class="modules-content">
+            <!-- Module 1: RAMP Report -->
+            <div class="module-block" data-index="0">
+                <div class="module-text">
+                    <h2 class="module-title">RAMP Report</h2>
+                    <p class="module-description">Real-time ramp operations dashboard with comprehensive flight tracking, turnaround monitoring, and SLA compliance reporting.</p>
+                    <ul class="module-features">
+                        <li>✓ Multi-airline flight visualization</li>
+                        <li>✓ Live turnaround tracking</li>
+                        <li>✓ Automated compliance reports</li>
+                        <li>✓ Gate assignment optimization</li>
+                    </ul>
+                </div>
+                <div class="module-visual">
+                    <div class="demo-card">
+                        <div class="card-header">
+                            <span class="card-title">Live Flight Board</span>
+                            <span class="status-indicator">● LIVE</span>
+                        </div>
+                        <div class="flight-list">
+                            <div class="flight-item">
+                                <div class="flight-info">
+                                    <span class="flight-number">AA 2847</span>
+                                    <span class="flight-route">JFK → LAX</span>
+                                </div>
+                                <div class="flight-status">
+                                    <span class="badge badge-green">On Time</span>
+                                    <span class="gate">Gate B24</span>
+                                </div>
+                            </div>
+                            <div class="flight-item">
+                                <div class="flight-info">
+                                    <span class="flight-number">DL 1024</span>
+                                    <span class="flight-route">ATL → ORD</span>
+                                </div>
+                                <div class="flight-status">
+                                    <span class="badge badge-yellow">Delayed</span>
+                                    <span class="gate">Gate C12</span>
+                                </div>
+                            </div>
+                            <div class="flight-item">
+                                <div class="flight-info">
+                                    <span class="flight-number">UA 456</span>
+                                    <span class="flight-route">SFO → DEN</span>
+                                </div>
+                                <div class="flight-status">
+                                    <span class="badge badge-green">On Time</span>
+                                    <span class="gate">Gate A8</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 2: Wheelchair Requests -->
+            <div class="module-block" data-index="1">
+                <div class="module-text">
+                    <h2 class="module-title">Wheelchair Requests</h2>
+                    <p class="module-description">Streamlined passenger assistance workflow from request to completion with instant team dispatch and real-time status updates.</p>
+                    <ul class="module-features">
+                        <li>✓ 30-second request creation</li>
+                        <li>✓ Automatic team routing</li>
+                        <li>✓ SMS & app notifications</li>
+                        <li>✓ Complete service history</li>
+                    </ul>
+                </div>
+                <div class="module-visual">
+                    <div class="demo-card">
+                        <div class="card-header">
+                            <span class="card-title">Active Requests</span>
+                            <span class="request-count">12 Active</span>
+                        </div>
+                        <div class="request-list">
+                            <div class="request-item">
+                                <div class="request-header">
+                                    <span class="request-id">#WC-2851</span>
+                                    <span class="badge badge-blue">En Route</span>
+                                </div>
+                                <div class="request-details">
+                                    <p>Sarah Mitchell • AA 2847</p>
+                                    <p class="detail-small">Gate B24 → Baggage Claim • 4 min ago</p>
+                                </div>
+                            </div>
+                            <div class="request-item">
+                                <div class="request-header">
+                                    <span class="request-id">#WC-2850</span>
+                                    <span class="badge badge-purple">Assigned</span>
+                                </div>
+                                <div class="request-details">
+                                    <p>John Anderson • DL 1024</p>
+                                    <p class="detail-small">Gate C12 → Security • 2 min ago</p>
+                                </div>
+                            </div>
+                            <div class="request-item">
+                                <div class="request-header">
+                                    <span class="request-id">#WC-2849</span>
+                                    <span class="badge badge-green">Completed</span>
+                                </div>
+                                <div class="request-details">
+                                    <p>Maria Garcia • UA 456</p>
+                                    <p class="detail-small">Arrivals → Gate A8 • 15 min ago</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 3: Real-Time Monitoring -->
+            <div class="module-block" data-index="2">
+                <div class="module-text">
+                    <h2 class="module-title">Real-Time Monitoring</h2>
+                    <p class="module-description">Mission-control dashboard for tracking all wheelchair services with live timers, SLA alerts, and performance analytics.</p>
+                    <ul class="module-features">
+                        <li>✓ Live service tracking</li>
+                        <li>✓ Automatic SLA warnings</li>
+                        <li>✓ Performance heatmaps</li>
+                        <li>✓ Team utilization metrics</li>
+                    </ul>
+                </div>
+                <div class="module-visual">
+                    <div class="demo-card">
+                        <div class="card-header">
+                            <span class="card-title">Service Monitor</span>
+                            <div class="monitor-stats">
+                                <span class="stat-pill stat-green">8 OK</span>
+                                <span class="stat-pill stat-yellow">3 Warning</span>
+                                <span class="stat-pill stat-red">1 Critical</span>
+                            </div>
+                        </div>
+                        <div class="monitor-grid">
+                            <div class="monitor-row">
+                                <span class="monitor-id">WC-2851</span>
+                                <span class="monitor-time">04:23</span>
+                                <span class="monitor-location">Gate B24</span>
+                                <span class="badge badge-green">OK</span>
+                            </div>
+                            <div class="monitor-row">
+                                <span class="monitor-id">WC-2849</span>
+                                <span class="monitor-time">09:45</span>
+                                <span class="monitor-location">Gate C12</span>
+                                <span class="badge badge-yellow">Warning</span>
+                            </div>
+                            <div class="monitor-row critical">
+                                <span class="monitor-id">WC-2847</span>
+                                <span class="monitor-time">12:18</span>
+                                <span class="monitor-location">Baggage A</span>
+                                <span class="badge badge-red">Critical</span>
+                            </div>
+                            <div class="monitor-row">
+                                <span class="monitor-id">WC-2850</span>
+                                <span class="monitor-time">03:02</span>
+                                <span class="monitor-location">Gate D8</span>
+                                <span class="badge badge-green">OK</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Module 4: Avatars Kiosk -->
+            <div class="module-block" data-index="3">
+                <div class="module-text">
+                    <h2 class="module-title">Avatars Kiosk</h2>
+                    <p class="module-description">AI-powered digital kiosks with branded avatars that promote frequent flyer programs and provide 24/7 passenger assistance.</p>
+                    <ul class="module-features">
+                        <li>✓ Natural conversation AI</li>
+                        <li>✓ Loyalty program enrollment</li>
+                        <li>✓ Multilingual support</li>
+                        <li>✓ Brand personality customization</li>
+                    </ul>
+                </div>
+                <div class="module-visual">
+                    <div class="demo-card kiosk-card">
+                        <div class="kiosk-screen">
+                            <div class="avatar-circle">
+                                <div class="avatar-glow"></div>
+                                <span class="avatar-emoji">👨‍✈️</span>
+                            </div>
+                            <div class="chat-messages">
+                                <div class="chat-bubble bot">
+                                    Welcome! How can I help you today?
+                                </div>
+                                <div class="chat-bubble user">
+                                    Tell me about rewards
+                                </div>
+                                <div class="chat-bubble bot">
+                                    Our premium members enjoy 2x miles, free upgrades, lounge access, and exclusive partner benefits!
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kiosk-benefits">
+                            <div class="benefit-chip">
+                                <span class="benefit-icon">✈️</span>
+                                <span>2x Miles</span>
+                            </div>
+                            <div class="benefit-chip">
+                                <span class="benefit-icon">⭐</span>
+                                <span>Free Upgrades</span>
+                            </div>
+                            <div class="benefit-chip">
+                                <span class="benefit-icon">🛋️</span>
+                                <span>Lounge Access</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer CTA -->
+    <section class="footer-cta">
+        <h2>Ready to Transform Your Operations?</h2>
+        <p>Join leading airlines using OpsCore for exceptional service delivery</p>
+        <button class="cta-button">Get Started Today</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <span class="logo-icon">🚀</span>
+                <span>OpsCore</span>
+            </div>
+            <p class="footer-tagline">Powering the future of aviation ground operations</p>
+            <p class="footer-copyright">&copy; 2026 OpsCore Aviation Systems. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
